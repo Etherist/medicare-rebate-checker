@@ -144,7 +144,7 @@ graph TD
 git clone https://github.com/your-username/medicare-rebate-checker.git
 cd medicare-rebate-checker
 
-# Create production-grade virtual environment
+# Create advanced working implementation virtual environment
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
 # .\venv\Scripts\activate  # Windows
