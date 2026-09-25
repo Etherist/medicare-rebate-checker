@@ -1,5 +1,34 @@
 # 🏥 Medicare Rebate Eligibility Checker
 
+
+<!-- engineering-maturity:start -->
+## Engineering status
+
+**Estimated implementation completeness: 75% — advanced working implementation.**  
+**Assessment confidence: high.**
+
+This is an advanced working implementation: the principal architecture and functional paths are materially built and demonstrable. Remaining work is concentrated in integration depth, verification, hardening and release preparation.
+
+**What is already significant:** a real multi-module implementation rather than a presentation-only repository; automated tests are included; CI/automation is represented in the repository; deployment or runtime packaging assets are present.
+
+**Remaining engineering work:** broaden automated verification across secondary and failure paths; finish release hardening and environment-level validation.
+
+**Production readiness:** Production readiness is not claimed yet. The project is better described as a substantial working implementation progressing through verification and hardening.
+
+| Evidence area | Remote repository evidence |
+| --- | --- |
+| Implementation | 11 source files; approximately 57 KiB of source code |
+| Verification | 3 test files; approximately 28 KiB of test code |
+| Automation | 2 GitHub Actions workflow(s) |
+| Build/configuration | 6 build/dependency manifest(s); 17 configuration file(s) |
+| Deployment | 8 deployment/runtime packaging asset(s) |
+| Documentation/examples | 23 documentation file(s); 0 example/demo file(s) |
+| Remote code inspection | 36 evidence-rich files read; 0 TODO/FIXME marker(s); 0 explicit unfinished marker(s) |
+
+
+<sub>Engineering estimate refreshed 2026-09-25 from GitHub repository metadata and remotely read source/test/configuration files. It is an evidence-based maturity estimate, not a claim that every runtime path has been independently executed or externally certified.</sub>
+<!-- engineering-maturity:end -->
+
 **Enterprise-Grade AI Agent System for Australian Healthcare | Demonstrating Advanced Agent Engineering Patterns**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
