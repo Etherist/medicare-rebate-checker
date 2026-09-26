@@ -29,30 +29,27 @@ This is an advanced working implementation: the principal architecture and funct
 <sub>Engineering estimate refreshed 2026-09-25 from GitHub repository metadata and remotely read source/test/configuration files. It is an evidence-based maturity estimate, not a claim that every runtime path has been independently executed or externally certified.</sub>
 <!-- engineering-maturity:end -->
 
-**Enterprise-Grade AI Agent System for Australian Healthcare | Demonstrating Advanced Agent Engineering Patterns**
+**Production-Oriented AI Agent Implementation for Australian Medicare Rebate Workflows | Demonstrating Advanced Agent Engineering Patterns**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/your-username/medicare-rebate-checker/main)
-[![CI](https://github.com/your-username/medicare-rebate-checker/actions/workflows/test.yml/badge.svg)](https://github.com/your-username/medicare-rebate-checker/actions)
-[![Docs](https://github.com/your-username/medicare-rebate-checker/actions/workflows/docs.yml/badge.svg)](https://github.com/your-username/medicare-rebate-checker/actions)
 
 ---
 
 ## ✨ Features
 
-✅ **Real-Time Eligibility Checks**: Validate Medicare rebates for any MBS item with sub-second response times  
+✅ **Interactive Eligibility Checks**: Calculate rebate outcomes against the bundled MBS demonstration dataset with responsive local execution  
 ✅ **Agentic Workflow Orchestration**: 4 autonomous agents collaborate using industry-standard patterns (LangChain-inspired)  
 ✅ **Gap Fee Calculator**: See out-of-pocket costs upfront with precise financial calculations  
 ✅ **Shareable Reports**: Export results as Markdown/PDF/JSON with customizable templates  
 ✅ **Demo-Ready**: Run locally or via Streamlit in seconds with zero configuration  
-✅ **Healthcare-Compliant**: Built to Australian Medicare standards and data handling requirements  
+✅ **Medicare/MBS-Oriented Design**: Implements selected MBS calculation and reporting concepts; production use requires authenticated data integration and accreditation  
 ✅ **Extensible Framework**: Plug-and-play architecture for adding new agent types and healthcare systems  
 ✅ **Observability Built-In**: Logging, metrics collection, and debugging hooks  
 
 ---
 
-## 🚀 Production Demo
+## 🚀 Local & Deployment Demo
 
 ### Option 1: Streamlit Web App (Recommended)
 ```bash
@@ -100,7 +97,7 @@ Open `notebooks/demo.ipynb` for a step-by-step walkthrough of agent interactions
 
 ---
 
-## 🏗️ Enterprise Architecture
+## 🏗️ Deployment-Oriented Architecture
 
 ### Agent Workflow & Communication Patterns
 ```mermaid
@@ -136,12 +133,12 @@ graph TD
 
 ---
 
-## 📦 Enterprise Installation
+## 📦 Installation & Deployment
 
 ### 1. Environment Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/medicare-rebate-checker.git
+git clone https://github.com/Etherist/medicare-rebate-checker.git
 cd medicare-rebate-checker
 
 # Create advanced working implementation virtual environment
@@ -253,13 +250,12 @@ For Helm chart (optional) and advanced configuration, see [Deployment Guide](doc
 ## 🧪 Comprehensive Testing Strategy
 
 ### Test Coverage & Quality Gates
-- **Unit Tests**: 85%+ coverage for all agent logic and utility functions
-- **Integration Tests**: End-to-end workflow validation with mocked external dependencies  
-- **Contract Tests**: API schema validation and backward compatibility
-- **Property Tests**: Mathematical invariants in rebate calculations
-- **Security Tests**: OWASP Top 10 scanning and penetration testing
-- **Performance Tests**: Load testing with Locust (1000+ concurrent users)
-- **Chaos Engineering**: Failure injection tests for resilience validation
+The repository currently contains focused agent and application test modules, with additional verification approaches documented as targets in `docs/testing.md`.
+
+- **Implemented tests**: agent calculations/validation and application/API behaviour
+- **Mocked dependencies**: integration paths use mocked external services where applicable
+- **Coverage target**: 85%+ for agent logic and utility functions; generate a fresh report to verify current coverage
+- **Documented future/extended verification**: contract, property-based, UI, performance, penetration and resilience testing
 
 ### Running the Test Suite
 For detailed testing strategy, see [Testing Guide](docs/testing.md).
@@ -317,7 +313,7 @@ logger.info("Rebate calculation completed",
 
 This project is [MIT licensed](LICENSE).
 
-### Healthcare Compliance Notes
+### Medicare/MBS Alignment Notes
 - **Data Handling**: No PHI/PII stored or transmitted unnecessarily
 - **Audit Trail**: All eligibility checks logged for compliance review
 - **Terms of Use**: Built for demonstration - production use requires Medicare API accreditation
@@ -331,7 +327,7 @@ This project is [MIT licensed](LICENSE).
 
 ---
 
-## 🙌 Contributing (see [docs/contributing](docs/contributing.md)) & Enterprise Practices
+## 🙌 Contributing (see [docs/contributing](docs/contributing.md)) & Engineering Practices
 
 ### Development Workflow
 ```bash
@@ -347,11 +343,11 @@ git push origin feature/agent-enhancement
 # Create PR via GitHub UI
 
 # PR Requirements:
-# - ✅ All tests pass
-# - ✅ Code review approval (2 required)
-# - ✅ Security scan clean
-# - ✅ Documentation updated
-# - ✅ Changelog entry
+# - Tests and quality checks pass
+# - Code review completed
+# - Security checks reviewed
+# - Documentation updated
+# - Changelog entry added where appropriate
 ```
 
 ### Code Quality Standards
